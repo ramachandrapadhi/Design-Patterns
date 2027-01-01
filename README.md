@@ -28,7 +28,7 @@
 
 **Example:** Database connection manager.
 
-[Back to Table of Contents](#table-of-contents)
+ **[⬆ Back to Top](#table-of-contents)**
 
 ## Factory Method
 
@@ -36,7 +36,7 @@
 
 **Example:** Email and SMS notification services.
 
-[Back to Table of Contents](#table-of-contents)
+ **[⬆ Back to Top](#table-of-contents)**
 
 ## Abstract Factory
 
@@ -44,7 +44,7 @@
 
 **Example:** Windows and Mac UI components.
 
-[Back to Table of Contents](#table-of-contents)
+ **[⬆ Back to Top](#table-of-contents)**
 
 ## Builder
 
@@ -52,7 +52,7 @@
 
 **Example:** Computer configuration.
 
-[Back to Table of Contents](#table-of-contents)
+
  **[⬆ Back to Top](#table-of-contents)**
 
 ## Prototype
