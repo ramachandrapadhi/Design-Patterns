@@ -1,6 +1,3 @@
-# Design-Patterns
-Design Patterns using java
-
 Design Patterns in Software Engineering
 
 A comprehensive guide to Object-Oriented Design Patterns (GoF), including definitions, explanations, and real-world examples.
