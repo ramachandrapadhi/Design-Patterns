@@ -294,9 +294,9 @@ SOLID stands for:
 
 # References
 
-- [Refactoring Guru - Design Patterns](https://refactoring.guru/design-patterns)
+<!-- - [Refactoring Guru - Design Patterns](https://refactoring.guru/design-patterns)
 - [SourceMaking - Design Patterns](https://sourcemaking.com/design_patterns)
-- [Head First Design Patterns - O'Reilly](https://www.oreilly.com/library/view/head-first-design/0596007124/)
+- [Head First Design Patterns - O'Reilly](https://www.oreilly.com/library/view/head-first-design/0596007124/) -->
 
 **[⬆ Back to Top](#Overview)**
 
