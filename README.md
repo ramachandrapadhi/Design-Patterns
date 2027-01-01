@@ -1,7 +1,7 @@
 
 # Design Patterns
 
-## Table of Contents
+## Design Patterns are proven, reusable solutions to commonly occurring software design problems. They provide a standard approach to designing software, making code more maintainable, flexible, scalable, and reusable. They are not ready-made code but templates that can be adapted to solve specific design challenges.
 
 ### Creational Design Patterns
 - [Singleton](#singleton)
