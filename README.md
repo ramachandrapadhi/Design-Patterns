@@ -1,6 +1,6 @@
 # Design Patterns
 
-## wewe
+## Table of Contents
 
 ### Creational Design Patterns
 - [Singleton](#singleton)
