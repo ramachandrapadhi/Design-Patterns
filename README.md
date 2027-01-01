@@ -53,6 +53,7 @@
 **Example:** Computer configuration.
 
 [Back to Table of Contents](#table-of-contents)
+ **[⬆ Back to Top](#table-of-contents)**
 
 ## Prototype
 
